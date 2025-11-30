@@ -1,0 +1,16 @@
+name: "CampusLink Solutions"
+output_dir: "docs"
+
+navbar:
+  title: "CampusLink"
+  left:
+    - text: "Home"
+      href: index.html
+    - text: "About"
+      href: about.html
+    - text: "Team"
+      href: team.html
+
+output:
+  html_document:
+    toc: false

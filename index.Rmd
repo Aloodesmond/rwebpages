@@ -1,0 +1,19 @@
+---
+title: "CampusLink Solutions"
+output: html_document
+---
+
+# CampusLink Solutions
+### *Smart Digital Tools for Student Life*
+
+Welcome to **CampusLink Solutions**, a student-run startup offering simple, reliable digital services that help university students stay organized, present themselves professionally, and manage their academic life more efficiently.
+
+We create study resources, design student portfolios, and support campus clubs with easy-to-manage websites.
+
+## What We Do
+- Student portfolios & personal websites  
+- Study tools and academic resource guides  
+- Digital support for campus clubs and societies  
+
+[Learn more about our services](about.html)  
+[Meet the Team](team.html)

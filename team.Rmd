@@ -1,0 +1,15 @@
+---
+title: "Team"
+output: html_document
+---
+
+# Meet the Team
+
+## Desmond Owiso — Founder & Lead Developer
+Desmond is a university student passionate about technology, digital organization tools, and helping other students succeed academically. He brings experience in web development, data analysis, and technical problem-solving. Desmond leads all design, development, and content creation for CampusLink Solutions.
+
+### Expertise
+- Web development (R Markdown, GitHub Pages, HTML)
+- Academic resource design
+- Digital content creation
+- Student support tools

@@ -1,0 +1,26 @@
+---
+title: "About & Services"
+output: html_document
+---
+
+# About CampusLink Solutions
+
+CampusLink Solutions was founded by a university student who recognized how difficult it can be to stay organized while juggling classes, projects, and extracurricular activities. Our mission is to provide simple, affordable digital tools that make student life easier.
+
+## Mission
+To empower students with accessible digital resources that support academic success, professional growth, and campus involvement.
+
+## Services We Offer
+### 1. Student Portfolio & CV Websites
+Lightweight online portfolios for internships, job applications, and scholarship opportunities.
+
+### 2. Study Tools & Academic Resources
+Custom revision guides, summary notes, and digital planners.
+
+### 3. Club & Society Websites
+Small websites for student organizations, with easy navigation and clean layouts.
+
+## Target Market
+- University and college students  
+- Student clubs, societies, and small campus-based organizations  
+- First-year students needing organization support
